@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship 10 Commandments: Move On Edition</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #e74c3c;
+            --secondary-color: #3498db;
+            --accent-color: #f39c12;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .commandment-list {
+            list-style: none;
+        }
+
+        .commandment-item {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .commandment-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .commandment-number {
+            background: var(--accent-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .commandment-text {
+            display: inline-block;
+            vertical-align: middle;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .voice-icon {
+            float: right;
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-top: -5px;
+            transition: transform 0.3s ease;
+        }
+
+        .commandment-item:hover .voice-icon {
+            transform: scale(1.2);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--light-bg);
+            color: var(--text-color);
+        }
+
+        .footer p {
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        .btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .commandment-text {
+                font-size: 1rem;
+            }
+            
+            .voice-icon {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-heart-broken"></i> Relationship 10 Commandments</h1>
+            <p>Para sa mga nag-mamove on mula sa ex</p>
+        </div>
+
+        <div class="content">
+            <ul class="commandment-list">
+                <li class="commandment-item" data-commandment="1">
+                    <span class="commandment-number">1</span>
+                    <span class="commandment-text">After matanggal ang total thyroidectomy, matuto kang iwan si ex monogamy at ex bigamy at focus nalang sa polygamy marami mas masaya.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="2">
+                    <span class="commandment-number">2</span>
+                    <span class="commandment-text">Pag-ayaw nya na may iba nayan iwan si ex hanap nalang ng iba.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="3">
+                    <span class="commandment-number">3</span>
+                    <span class="commandment-text">Magkaroon ka ng no contact rule kayna ex para kapag si ex hindi makamove on sakin wag na balikan kung may third party na tayo.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="4">
+                    <span class="commandment-number">4</span>
+                    <span class="commandment-text">Iwasan balikan sina ex kapag may third party sya gawin natin syang tangahabambuhay.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="5">
+                    <span class="commandment-number">5</span>
+                    <span class="commandment-text">Move on isang beses lang infinity walang forever sa red flag at green flag sa kabila.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="6">
+                    <span class="commandment-number">6</span>
+                    <span class="commandment-text">Kapag adultery sila concubinage na kami.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="7">
+                    <span class="commandment-number">7</span>
+                    <span class="commandment-text">Follow ang rules ni Solomon 1,000 kabit to infinity lovers.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="8">
+                    <span class="commandment-number">8</span>
+                    <span class="commandment-text">Kapag nagcheat sya dahil sa selos cheat natin sya para kalimutan sina ex.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="9">
+                    <span class="commandment-number">9</span>
+                    <span class="commandment-text">Kapag wala ng feelings sina ex move on na hindi ko sya mahal hanap nalang ako ng bago.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+                
+                <li class="commandment-item" data-commandment="10">
+                    <span class="commandment-number">10</span>
+                    <span class="commandment-text">Wag balikkan si ex monogamy at ex bigamy kasi past is past polygamy marami akong nanay atlís sa tulong ng diyos walang mawawala maraming isda sa dagat marami pang magmamahal sayo kahit after loss atlís may mga bagong simula na darating basta move on lang iwan sina ex hanap nalang ng iba for better good.</span>
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p><strong>Mga Pangako:</strong></p>
+            <p>No more drama, only progress!</p>
+            <a href="#" class="btn">Start Your New Chapter</a>
+        </div>
+    </div>
+
+    <script>
+        // Voice synthesis function
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH'; // Tagalog language setting
+                
+                // Add some personality to the voice
+                utterance.rate = 0.9; // Slightly slower for emphasis
+                utterance.pitch = 1.1; // Slightly higher pitch
+                utterance.volume = 0.9; // Good volume level
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+            }
+        }
+
+        // Add click event listeners to each commandment
+        document.querySelectorAll('.commandment-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const commandmentNumber = item.getAttribute('data-commandment');
+                const commandmentText = item.querySelector('.commandment-text').textContent;
+                
+                console.log(`Speaking commandment ${commandmentNumber}:`, commandmentText);
+                speakText(commandmentText);
+            });
+        });
+
+        // Optional: Add animation feedback when speaking
+        document.querySelectorAll('.commandment-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
